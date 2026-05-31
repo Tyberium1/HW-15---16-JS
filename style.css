@@ -1,0 +1,21 @@
+body {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.country-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.country-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.country-card img {
+  border: 1px solid #ccc;
+}
